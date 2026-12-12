@@ -195,32 +195,33 @@
 
 <script>
 const surprises = {
-  1: "✨ Benvenuto nel Calendario dell'Avvento 2026 di BrokerEnergetico.it!",
-  2: "☕ Oggi ti meriti una pausa dolce: prenditi 5 minuti per un buon caffè o una cioccolata calda!",
-  3: "🎶 Metti la tua canzone natalizia preferita e lasciati trasportare dall'atmosfera delle feste.",
-  4: "🌟 La scelta giusta parte sempre dai piccoli gesti quotidiani!",
-  5: "🍪 Oggi hai il via libera per concederti il tuo dolcetto preferito.",
-  6: "🎬 Serata film di Natale sul divano con coperta calda e luci soffuse!",
-  7: "💌 Un augurio speciale per darti la carica giusta in questa giornata.",
-  8: "🎄 È l'Immacolata! Il momento perfetto per accendere le luci dell'albero.",
-  9: "😊 Sorridi: la magia del Natale sta arrivando!",
-  10: "🚶‍♂️ Ideale per una passeggiata serale ad ammirare le luminarie natalizie.",
-  11: "✨ Il regalo più bello resta sempre il tempo condiviso con chi ami.",
-  12: "🎅 Siamo a metà percorso! Continua a goderti ogni singola giornata.",
-  13: "🕯️ Santa Lucia: che questa giornata ti porti tanta luce e serenità.",
-  14: "🍕 Stasera niente fornelli: concediti una buona pizza in compagnia!",
-  15: "❄️ Prenditi 15 minuti oggi solo per rilassarti e ricaricare le energie.",
-  16: "🎁 Mancano pochi giorni: hai già pensato a tutti i regali di Natale?",
-  17: "🌟 Non smettere mai di brillare e di credere nei tuoi progetti!",
-  18: "🎶 Consiglio musicale del giorno: alza il volume sui grandi classici di Natale!",
-  19: "🍫 Una piccola dolcezza per rendere speciale questa giornata d'inverno.",
-  20: "✨ Mancano solo 5 giorni a Natale! Respira l'aria di festa.",
-  21: "❄️ Benvenuto inverno! Che possa portarti tanto calore in casa e nel cuore.",
-  22: "🤗 Oggi regala un sorriso o un abbraccio sincero a chi ti sta accanto!",
-  23: "🎄 Domani è la Vigilia: prepara i tuoi auguri più belli.",
-  24: "🌟 Buona Vigilia di Natale da tutto il team di BrokerEnergetico.it!",
-  25: "🎅❤️ Merry Christmas! Tantissimi auguri di un meraviglioso Natale ricco di gioia e serenità!"
+  1: "✨ Benvenuto nel Calendario dell'Avvento 2026 di <b>BrokerEnergetico.it</b>! Ogni giorno fino a Natale troverai un pensiero festivo o un consiglio pratico per alleggerire le tue bollette. 🎄",
+  2: "🌡️ <b>Consiglio Risparmio:</b> Imposta il termostato di casa tra <b>19°C e 20°C</b>. Ridurre la temperatura di un solo grado permette di risparmiare fino al <b>7%</b> sui consumi di riscaldamento!",
+  3: "☕ Oggi concediti una pausa rilassante con una cioccolata calda: il vero benessere inizia dal calore di casa. Buona giornata!",
+  4: "🔌 <b>Occhio allo stand-by:</b> TV, decoder e console spenti ma collegati alla presa consumano energia tutto l'anno. Usa una ciabatta con interruttore per tagliare gli sprechi invisibili!",
+  5: "🎁 <b>Regalo di Natale anticipato:</b> Hai controllato se la tua tariffa luce e gas è ancora conveniente? Richiedi un'analisi gratuita e senza impegno!<br><br><a href='https://brokerenergetico.it' target='_blank' style='display:inline-block; background:#8b0c16; color:#fff; padding:8px 16px; border-radius:6px; text-decoration:none; font-weight:bold;'>Scopri di più su BrokerEnergetico.it 👉</a>",
+  6: "🎬 Serata film di Natale sul divano con coperta calda e luci dell'albero accese: l'atmosfera perfetta per ricaricare le energie!",
+  7: "🫧 <b>Elettrodomestici furbi:</b> Avvia lavatrice e lavastoviglie sempre a <b>pieno carico</b> e preferisci i programmi Eco a basse temperature (30°C-40°C): l'80% dell'energia serve solo a scaldare l'acqua!",
+  8: "🎄 <b>Buona Festa dell'Immacolata!</b> È il momento ideale per accendere le luci di Natale (rigorosamente a <b>LED</b>, che consumano fino all'85% in meno delle vecchie lampadine!).",
+  9: "⏰ <b>Fasce orarie (F23):</b> Se hai una tariffa bioraria o trioraria, concentra l'uso degli elettrodomestici più energivori dopo le <b>19:00</b> nei giorni feriali e durante tutto il weekend.",
+  10: "😊 Sorridi: la scelta giusta parte sempre dalle piccole attenzioni quotidiane. Buona giornata da tutto il team di <b>BrokerEnergetico.it</b>!",
+  11: "🪟 <b>Trattieni il calore:</b> Chiudi tapparelle, persiane e tende appena cala il sole per evitare dispersioni termiche dalle finestre durante la notte.",
+  12: "🎅 <b>Metà percorso!</b> Siamo a metà dicembre: continua a goderti la magia dell'attesa. Ricorda che per ogni dubbio sulle tue utenze siamo al tuo fianco!<br><br><a href='https://brokerenergetico.it' target='_blank' style='color:#8b0c16; font-weight:bold;'>Visita BrokerEnergetico.it ✨</a>",
+  13: "🕯️ <b>Buona Santa Lucia!</b> Che questa giornata porti tanta luce, serenità e calore nella tua casa e nella tua famiglia.",
+  14: "🍳 <b>Trucco in cucina:</b> Usa sempre il coperchio sulle pentole quando bolli l'acqua e spegni il fornello o la piastra 2-3 minuti prima del termine della cottura per sfruttare il calore residuo.",
+  15: "❄️ Prenditi 15 minuti oggi solo per te: rilassati, respira e goditi la tranquillità delle feste in arrivo.",
+  16: "📄 <b>Sai leggere la tua bolletta?</b> Spesso si paga più del dovuto per voci poco chiare o offerte scadute. Inviaci la tua ultima bolletta per un check-up gratuito!<br><br><a href='https://brokerenergetico.it' target='_blank' style='display:inline-block; background:#8b0c16; color:#fff; padding:8px 16px; border-radius:6px; text-decoration:none; font-weight:bold;'>Richiedi Check-up Gratuito 👉</a>",
+  17: "🔥 <b>Manutenzione caldaia:</b> Una caldaia pulita e controllata regolarmente non solo è più sicura, ma consuma fino al <b>10% in meno</b> di gas.",
+  18: "🎶 Consiglio del giorno: alza il volume sulla tua canzone natalizia preferita e porta un po' di allegria in casa o in ufficio!",
+  19: "❄️ <b>Frigorifero efficiente:</b> Controlla che non si formi brina nel freezer (aumenta i consumi fino al 30%) e non inserire mai cibi ancora caldi nel frigo.",
+  20: "✨ Mancano solo 5 giorni a Natale! Il regalo più prezioso resta sempre il tempo condiviso con le persone a cui vogliamo bene.",
+  21: "☃️ <b>Benvenuto Inverno!</b> Sfiatare i termosifoni per eliminare l'aria nei tubi li fa scaldare subito in modo uniforme, migliorando il comfort e riducendo i consumi.",
+  22: "🤗 Oggi regala un sorriso sincero a chi incontri: l'energia positiva è l'unica che non costa nulla e si moltiplica quando la condividi!",
+  23: "🎁 <b>Vigilia della Vigilia:</b> Tutto pronto per le feste? Se tra i buoni propositi del nuovo anno c'è il risparmio in bolletta, noi siamo pronti ad aiutarti.<br><br><a href='https://brokerenergetico.it' target='_blank' style='color:#8b0c16; font-weight:bold;'>Contattaci su BrokerEnergetico.it 🎄</a>",
+  24: "🌟 <b>Buona Vigilia di Natale!</b> Che questa serata speciale illumini la tua casa di gioia, affetto e serenità. Auguri da <b>BrokerEnergetico.it — La Scelta Giusta</b>!",
+  25: "🎅❤️ <b>Merry Christmas!</b> Tantissimi auguri di un meraviglioso Natale ricco di felicità, calore e serenità a te e ai tuoi cari da tutto il team di <b>BrokerEnergetico.it</b>! 🎄✨"
 };
+
 
 const modal = document.getElementById('modal');
 const modalTitle = document.getElementById('modalTitle');
