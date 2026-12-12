@@ -58,7 +58,7 @@
   }
 
   .spot.locked:hover {
-    background-color: rgba(0, 0, 0, 0.25);
+    background-color: rgba(0, 0, 0, 0.28);
     box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.35);
   }
 
@@ -173,7 +173,7 @@
 <body>
 
 <div class="calendar-wrapper">
-    <img src="Red Yellow Illustrative Style Advent Calendar Christmas Document A4.jpg" alt="Calendario dell'Avvento 2026" class="calendar-bg">
+  <img src="Red Yellow Illustrative Style Advent Calendar Christmas Document A4.jpg" alt="Calendario dell'Avvento 2026" class="calendar-bg">
 
   <div class="hotspot-grid">
     <div class="spot d1" data-day="1"></div>
@@ -213,7 +213,6 @@
 </div>
 
 <script>
-// Imposta su true solo se vuoi testare tutte le caselle prima del tempo
 const TEST_MODE = false;
 const TARGET_YEAR = 2026;
 
@@ -236,34 +235,4 @@ const surprises = {
   16: "📄 <b>Sai leggere la tua bolletta?</b> Spesso si paga più del dovuto per voci poco chiare o offerte scadute. Inviaci la tua ultima bolletta per un check-up gratuito!<br><br><a href='https://brokerenergetico.it' target='_blank' style='display:inline-block; background:#8b0c16; color:#fff; padding:8px 16px; border-radius:6px; text-decoration:none; font-weight:bold;'>Richiedi Check-up Gratuito 👉</a>",
   17: "🔥 <b>Manutenzione caldaia:</b> Una caldaia pulita e controllata regolarmente non solo è più sicura, ma consuma fino al <b>10% in meno</b> di gas.",
   18: "🎶 Consiglio del giorno: alza il volume sulla tua canzone natalizia preferita e porta un po' di allegria in casa o in ufficio!",
- il risparmio in bolletta, noi siamo pronti ad aiutarti.<br><br><a href='https://brokerenergetico.it' target='_blank' style='color:#8b0c16; font-weight:bold;'>Contattaci su BrokerEnergetico.it 🎄</a>",
-  24: "🌟 <b>Buona Vigilia di Natale!</b> Che questa serata speciale illumini la tua casa di gioia, affetto e serenità. Auguri da <b>BrokerEnergetico.it — La Scelta Giusta</b>!",
-  25: "🎅❤️ <b>Merry Christmas!</b> Tantissimi auguri di un meraviglioso Natale ricco di felicità, calore e serenità a te e ai tuoi cari da tutto il team di <b>BrokerEnergetico.it</b>! 🎄✨"
-};
-
-
-const modal = document.getElementById('modal');
-const modalTitle = document.getElementById('modalTitle');
-const modalBody = document.getElementById('modalBody');
-let opened = JSON.parse(localStorage.getItem('advent2026_opened')) || [];
-
-document.querySelectorAll('.spot').forEach(spot => {
-  const day = parseInt(spot.dataset.day);
-  if (opened.includes(day)) spot.classList.add('opened');
-  spot.addEventListener('click', () => {
-    modalTitle.textContent = day === 25 ? "🎄 25 Dicembre - Merry Christmas!" : `🎁 Casella ${day} Dicembre`;
-    modalBody.innerHTML = surprises[day] || "Buone feste! ✨";
-    modal.style.display = 'flex';
-    if (!opened.includes(day)) {
-      opened.push(day);
-      localStorage.setItem('advent2026_opened', JSON.stringify(opened));
-      spot.classList.add('opened');
-    }
-  });
-});
-
-function closeModal() { modal.style.display = 'none'; }
-window.addEventListener('click', e => { if (e.target === modal) closeModal(); });
-</script>
-</body>
-</html>
+  19: "❄️ <b>Frigorifero efficiente:</b> Controlla che non si formi brina nel freezer (aumenta i consumi fino al 30%) e non inserire mai cibi ancora caldi nel frigo.",
